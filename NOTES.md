@@ -1,8 +1,7 @@
-**Skyline 1.0.2**
+Skyline 1.0.3 ties the app into TorusApps.com.
 
-- Check for updates now opens the new version in your browser instead of installing it from inside the app, so Skyline no longer asks for permission to install apps.
-- The small heading and intro text on the welcome screen are easier to read over a bright sky.
+- Check for updates now reads the signed catalogue on TorusApps.com instead of GitHub, only when you tap it; when a newer version is out it says Update available and opens the Skyline page in your browser (nothing downloads in the app).
+- More apps now opens torusapps.com; the list of apps built into Skyline is gone.
+- About now has Website, More apps and Privacy policy buttons, with Developed by Jonathan Jackson and hello@torusapps.com.
 
-Download **Skyline.apk** below. It installs over 1.0.1 and keeps your places and settings.
-
-SHA-256: `b6609922ea642d04182ca270f4c59a05954acbac847be2811100faa772cd35d1`
+Installs over the earlier version and keeps everything.
